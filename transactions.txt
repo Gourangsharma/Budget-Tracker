@@ -1,0 +1,2 @@
+income,500.0,salary,bonus
+expense,200.0,food,lunch
